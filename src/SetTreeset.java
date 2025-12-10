@@ -2,7 +2,9 @@ import java.util.TreeSet;
 public class SetTreeset {
     public static void main(String[] args) {
         TreeSet<Integer> n=new TreeSet<>(); // tree set maintain ascending order
-        n.add(2);
+        n.add(2)
+
+        ;
         n.add(1);
         n.add(35);
         n.add(10);
